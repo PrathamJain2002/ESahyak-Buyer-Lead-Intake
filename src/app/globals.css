@@ -24,3 +24,66 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Ensure proper z-index stacking for dropdowns */
+[data-radix-popper-content-wrapper] {
+  z-index: 9999 !important;
+}
+
+/* Fix for overlapping dropdowns */
+.radix-select-content {
+  z-index: 9999 !important;
+}
+
+/* Ensure dropdown content is completely opaque */
+[data-radix-select-content] {
+  background-color: white !important;
+  background: white !important;
+  opacity: 1 !important;
+  z-index: 9999 !important;
+}
+
+/* Ensure the viewport is also opaque */
+[data-radix-select-viewport] {
+  background-color: white !important;
+  background: white !important;
+}
+
+/* Ensure all interactive elements have cursor pointer */
+button:not(:disabled),
+[role="button"]:not(:disabled),
+a,
+input[type="button"],
+input[type="submit"],
+input[type="reset"],
+[data-radix-select-trigger],
+[data-radix-select-item],
+[data-radix-select-scroll-up-button],
+[data-radix-select-scroll-down-button],
+tr[class*="hover"],
+[class*="hover"]:not(input):not(textarea):not(select),
+[onclick],
+[onClick] {
+  cursor: pointer !important;
+}
+
+/* Ensure disabled elements have not-allowed cursor */
+button:disabled,
+[role="button"]:disabled,
+input:disabled,
+textarea:disabled,
+select:disabled {
+  cursor: not-allowed !important;
+}
+
+/* Ensure text inputs have text cursor */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+input[type="tel"],
+input[type="url"],
+input[type="number"],
+textarea {
+  cursor: text !important;
+}
