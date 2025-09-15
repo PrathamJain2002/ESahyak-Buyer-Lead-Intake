@@ -1,0 +1,4 @@
+fullName,email,phone,city,propertyType,bhk,purpose,budgetMin,budgetMax,timeline,source,notes,tags,status
+John Doe,john@example.com,1234567890,INVALID_CITY,APARTMENT,TWO,BUY,5000000,8000000,THREE_TO_SIX_MONTHS,WEBSITE,Interested in 2BHK,premium urgent,NEW
+Jane Smith,jane@example.com,987654321,CHANDIGARH,INVALID_TYPE,THREE,RENT,3000000,5000000,INVALID_TIMELINE,REFERRAL,Looking for 3BHK,urgent,INVALID_STATUS
+Bob Wilson,bob@example.com,12345,CHANDIGARH,VILLA,,BUY,10000000,15000000,EXPLORING,CALL,Interested in villa,premium,QUALIFIED
